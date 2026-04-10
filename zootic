@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Zootic | Uganda's No.1 Online Veterinary Store | Vet Medicines & Supplies</title>
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Zootic Uganda - Buy genuine NDA-registered veterinary medicines, dewormers, vaccines, and farm supplies. Fast delivery across Kampala & Uganda. Trusted by farmers.">
+  <meta name="keywords" content="veterinary products Uganda, buy animal medicine Uganda, cattle dewormers Uganda, poultry vaccines Uganda, vet supplies Kampala, animal health supplements, NDA vet medicines">
+  <meta name="author" content="Zootic Uganda">
+  <meta name="robots" content="index, follow">
+  <!-- Canonical URL (prevents duplicate content) -->
+  <link rel="canonical" href="https://www.zooticuganda.com/">
+  <!-- JSON-LD Structured Data for Rich Snippets (Organization + Products) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VeterinaryStore",
+    "name": "Zootic Uganda",
+    "image": "https://www.zooticuganda.com/logo.png",
+    "url": "https://www.zooticuganda.com",
+    "telephone": "+256700123456",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Plot 14, Kampala Road",
+      "addressLocality": "Kampala",
+      "addressCountry": "UG"
+    },
+    "priceRange": "UGX",
+    "openingHours": "Mo-Fr 08:00-18:00",
+    "sameAs": ["https://www.facebook.com/zooticuganda","https://www.instagram.com/zooticuganda"]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "itemListElement": [
+      {"@type":"Product","name":"Cattle Dewormer (Levamisole)","description":"NDA-UG-021 - Broad spectrum dewormer for cattle","offers":{"@type":"Offer","price":"25000","priceCurrency":"UGX","availability":"https://schema.org/InStock"}},
+      {"@type":"Product","name":"Poultry Newcastle Vaccine","description":"NDA-UG-045 - Live vaccine for poultry","offers":{"@type":"Offer","price":"18500","priceCurrency":"UGX","availability":"https://schema.org/InStock"}},
+      {"@type":"Product","name":"Multivitamin Livestock Supplement","description":"NDA-UG-102 - Boosts immunity","offers":{"@type":"Offer","price":"32000","priceCurrency":"UGX","availability":"https://schema.org/InStock"}}
+    ]
+  }
+  </script>
+  <!-- Google Fonts + Font Awesome -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Roboto', sans-serif; background: #fff; color: #1e2a2f; line-height: 1.5; scroll-behavior: smooth; }
+    :root {
+      --primary: #1E4A2F; --primary-dark: #143522; --gold: #D4AF37; --gold-light: #f0e0a0;
+      --gray-bg: #f9fafb; --gray-border: #e2e8f0; --text-dark: #1e2a2f; --text-muted: #4a5b5e;
+      --white: #ffffff; --shadow-sm: 0 4px 12px rgba(0,0,0,0.05); --shadow-md: 0 8px 24px rgba(0,0,0,0.08);
+    }
+    .container { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+    /* header */
+    .site-header { background: var(--white); box-shadow: var(--shadow-sm); position: sticky; top: 0; z-index: 100; border-bottom: 1px solid var(--gray-border); }
+    .header-inner { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; padding: 16px 0; }
+    .logo h1 { font-size: 1.8rem; font-weight: 800; letter-spacing: -0.5px; }
+    .logo span { color: var(--gold); }
+    .logo .tagline { font-size: 0.7rem; color: var(--text-muted); }
+    .main-nav ul { display: flex; gap: 28px; list-style: none; align-items: center; }
+    .main-nav a { font-weight: 500; color: var(--text-dark); transition: 0.2s; }
+    .main-nav a:hover, .main-nav .active { color: var(--primary); border-bottom: 2px solid var(--gold); padding-bottom: 4px; }
+    .cart-icon { position: relative; font-size: 1.4rem; cursor: pointer; }
+    .cart-count { background: var(--gold); color: #1e2a2f; font-size: 0.7rem; font-weight: bold; border-radius: 50%; width: 18px; height: 18px; display: inline-flex; align-items: center; justify-content: center; position: absolute; top: -8px; right: -12px; }
+    .dropdown { position: relative; }
+    .dropdown-content { display: none; position: absolute; background: white; min-width: 220px; box-shadow: var(--shadow-md); border-radius: 12px; padding: 12px 0; z-index: 10; top: 30px; }
+    .dropdown:hover .dropdown-content { display: block; }
+    .dropdown-content a { display: block; padding: 8px 20px; color: var(--text-dark); }
+    /* hero */
+    .hero { background: linear-gradient(120deg, #eef5ec 0%, #ffffff 100%); padding: 64px 0; text-align: center; }
+    .hero h2 { font-size: 2.4rem; font-weight: 700; color: var(--primary); margin-bottom: 16px; }
+    .hero p { font-size: 1.2rem; max-width: 700px; margin: 0 auto 28px; color: var(--text-muted); }
+    .btn { display: inline-block; background: var(--primary); color: white; padding: 12px 32px; border-radius: 40px; font-weight: 600; transition: 0.2s; border: none; cursor: pointer; }
+    .btn-gold { background: var(--gold); color: #1e2a2f; }
+    .btn-gold:hover { background: #c6a229; }
+    .btn:hover { background: var(--primary-dark); transform: translateY(-2px); }
+    /* value pillars */
+    .pillars { display: flex; flex-wrap: wrap; justify-content: center; gap: 32px; padding: 48px 24px; background: var(--gray-bg); }
+    .pillar-card { background: white; padding: 28px 20px; text-align: center; border-radius: 24px; flex: 1; min-width: 200px; box-shadow: var(--shadow-sm); }
+    .pillar-card i { font-size: 2.5rem; color: var(--gold); margin-bottom: 16px; }
+    /* categories grid */
+    .section-title { font-size: 1.8rem; margin: 48px 0 24px; display: inline-block; }
+    .category-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 24px; margin: 32px 0; }
+    .category-item { background: var(--gray-bg); padding: 24px; text-align: center; border-radius: 20px; transition: 0.2s; font-weight: 500; cursor: pointer; }
+    .category-item:hover { background: #e9f0e6; transform: translateY(-5px); }
+    /* product grid */
+    .product-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 28px; margin: 32px 0; }
+    .product-card { background: white; border-radius: 20px; border: 1px solid var(--gray-border); padding: 16px; text-align: center; transition: 0.2s; }
+    .product-card:hover { box-shadow: var(--shadow-md); transform: translateY(-4px); }
+    .product-card img { width: 100%; max-height: 160px; object-fit: contain; background: #f8fafc; border-radius: 12px; }
+    .price { color: var(--primary); font-weight: 700; font-size: 1.2rem; margin: 8px 0; }
+    .nda-badge { font-size: 0.7rem; background: #eef2ff; display: inline-block; padding: 2px 8px; border-radius: 30px; margin: 6px 0; }
+    .rating { color: var(--gold); margin: 8px 0; }
+    .add-to-cart { background: var(--gold); border: none; padding: 8px 16px; border-radius: 40px; font-weight: bold; cursor: pointer; width: 100%; }
+    /* filter sidebar mockup */
+    .filter-sidebar { background: var(--gray-bg); padding: 20px; border-radius: 24px; margin-bottom: 24px; display: flex; flex-wrap: wrap; gap: 20px; justify-content: space-between; align-items: center; }
+    .filter-group select, .filter-group input { padding: 8px 12px; border-radius: 40px; border: 1px solid var(--gray-border); }
+    /* breadcrumb */
+    .breadcrumb { padding: 12px 0; font-size: 0.85rem; background: #f9fafb; margin-bottom: 16px; }
+    .breadcrumb a { color: var(--primary); text-decoration: none; }
+    /* footer */
+    .footer { background: #0f2a1c; color: #e2e8f0; padding: 48px 0 24px; margin-top: 64px; }
+    .footer-grid { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 32px; }
+    .footer a { color: #cbd5e1; text-decoration: none; }
+    /* modals */
+    .cart-modal, .checkout-modal { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.5); z-index: 1000; justify-content: center; align-items: center; }
+    .cart-content, .checkout-content { background: white; max-width: 600px; width: 90%; border-radius: 28px; padding: 28px; max-height: 80vh; overflow-y: auto; }
+    .close-modal { float: right; font-size: 28px; cursor: pointer; }
+    .ssl-badge { display: flex; align-items: center; gap: 8px; background: #e8f0e8; padding: 8px 16px; border-radius: 60px; width: fit-content; margin-top: 16px; }
+    @media (max-width: 768px) {
+      .header-inner { flex-direction: column; gap: 12px; }
+      .main-nav ul { gap: 16px; flex-wrap: wrap; justify-content: center; }
+      .hero h2 { font-size: 1.8rem; }
+    }
+  </style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="logo">
+      <h1>Zootic<span>.</span></h1>
+      <div class="tagline">Uganda's trusted veterinary store | NDA Registered</div>
+    </div>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="#" class="active" data-page="home">Home</a></li>
+        <li class="dropdown"><a href="#">Shop <i class="fas fa-chevron-down"></i></a>
+          <div class="dropdown-content">
+            <a href="#" data-category="Veterinary Medicines">Veterinary Medicines</a>
+            <a href="#" data-category="Supplements">Animal Health Supplements</a>
+            <a href="#" data-category="Equipment">Veterinary Equipment</a>
+            <a href="#" data-category="Feeds">Animal Feeds</a>
+            <a href="#" data-category="Pest Control">Pest & Disease Control</a>
+            <a href="#" data-category="Hygiene">Farm Hygiene</a>
+          </div>
+        </li>
+        <li><a href="#" data-page="about">About Us</a></li>
+        <li><a href="#" data-page="blog">Vet Advice Blog</a></li>
+        <li><a href="#" data-page="contact">Contact</a></li>
+        <li><i class="fas fa-search" style="cursor:pointer;"></i></li>
+        <li class="cart-icon" id="cartIcon"><i class="fas fa-shopping-cart"></i><span id="cartCount" class="cart-count">0</span></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- Breadcrumb dynamic will be injected -->
+<div id="breadcrumbContainer" class="container breadcrumb"></div>
+
+<main id="mainContent"></main>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div><h3>Zootic Uganda</h3><p>Plot 14, Kampala Road, Kampala<br>support@zooticuganda.com<br>+256 700 123 456</p><div class="ssl-badge"><i class="fas fa-lock"></i> SSL Secure | Verified by SafeBuy</div></div>
+    <div><h4>Information</h4><a href="#" data-page="privacy">Privacy Policy</a><br><a href="#" data-page="terms">Terms & Conditions</a><br><a href="#" data-page="returns">Returns Policy</a><br><a href="#" data-page="sitemap">Sitemap (HTML)</a><br><a href="#" id="xmlSitemapLink">sitemap.xml</a></div>
+    <div><h4>Follow Us</h4><i class="fab fa-facebook fa-lg"></i> <i class="fab fa-instagram fa-lg"></i> <a href="https://wa.me/256700123456" target="_blank" style="color:white;"><i class="fab fa-whatsapp fa-lg"></i> WhatsApp Chat</a><div style="margin-top: 10px;">Newsletter: <input type="email" id="newsEmail" placeholder="your@email.com"><button onclick="alert('✅ Subscribed! Welcome 10% code: ZOOTIC10')">Subscribe</button></div></div>
+  </div>
+  <div class="container" style="text-align:center; margin-top:32px;">© 2025 Zootic — Quality Animal Health Products, Delivered to Your Door. NDA Registered Supplier</div>
+</footer>
+
+<!-- Cart & Checkout Modals -->
+<div id="cartModal" class="cart-modal"><div class="cart-content"><span class="close-modal" id="closeCart">&times;</span><h2>Your Cart</h2><div id="cartItemsList"></div><div id="cartTotal"></div><button id="proceedCheckoutBtn" class="btn" style="width:100%; margin-top:12px;">Proceed to Checkout</button><button id="emptyCartBtn" style="background:#ccc; margin-top:8px;">Empty Cart</button></div></div>
+<div id="checkoutModal" class="cart-modal"><div class="checkout-content"><span class="close-modal" id="closeCheckout">&times;</span><h3>Checkout (Secure SSL)</h3><div id="checkoutStep1"><label>Delivery Details</label><input type="text" placeholder="Full name" id="fullName"><input type="text" placeholder="Address (Kampala/Upcountry)" id="address"><input type="tel" placeholder="Phone (MTN/Airtel Money)" id="phone"><label><input type="checkbox" id="createAccount"> Create account after purchase</label><br><button id="nextStepBtn" class="btn-gold btn">Next: Payment</button></div><div id="checkoutStep2" style="display:none;"><p>Select Payment:</p><button class="pay-option" data-method="MTN Mobile Money">MTN Mobile Money</button><button class="pay-option" data-method="Airtel Money">Airtel Money</button><button class="pay-option" data-method="Visa/Mastercard">Visa/Mastercard</button><button class="pay-option" data-method="Bank Transfer">Bank Transfer</button><div id="payLinkArea" style="margin-top:20px;"></div></div><div id="checkoutStep3" style="display:none;"><p>✅ Order Confirmed! Thank you.</p><p>Confirmation email & SMS sent (simulated).</p><button id="continueShopBtn">Continue Shopping</button></div></div></div>
+
+<script>
+  // ---------- ENHANCED PRODUCTS (with NDA, ratings, real images, reviews) ----------
+  const products = [
+    { id: 1, name: "Cattle Dewormer (Levamisole)", price: 25000, category: "Veterinary Medicines", image: "https://placehold.co/400x300/1E4A2F/white?text=Cattle+Dewormer", nda: "NDA-UG-021", rating: 4.8, reviews: 24, stock: true, description: "Broad-spectrum dewormer for cattle, sheep, and goats. Effective against roundworms and lungworms." },
+    { id: 2, name: "Poultry Newcastle Vaccine", price: 18500, category: "Veterinary Medicines", image: "https://placehold.co/400x300/D4AF37/1E2A2F?text=Newcastle+Vaccine", nda: "NDA-UG-045", rating: 4.9, reviews: 37, stock: true, description: "Live attenuated vaccine for broilers and layers." },
+    { id: 3, name: "Multivitamin Livestock Supplement", price: 32000, category: "Supplements", image: "https://placehold.co/400x300/1E4A2F/white?text=Vitamins", nda: "NDA-UG-102", rating: 4.6, reviews: 18, stock: true, description: "Boosts immunity, improves coat & milk production." },
+    { id: 4, name: "Veterinary Stethoscope", price: 75000, category: "Equipment", image: "https://placehold.co/400x300/D4AF37/1E2A2F?text=Stethoscope", nda: "N/A (Device)", rating: 4.7, reviews: 12, stock: true, description: "Dual-head stethoscope for large animals." },
+    { id: 5, name: "High Protein Pig Grower Feed (25kg)", price: 89000, category: "Feeds", image: "https://placehold.co/400x300/1E4A2F/white?text=Pig+Feed", nda: "Feed Standard", rating: 4.5, reviews: 9, stock: true },
+    { id: 6, name: "Acaricide Tick Spray", price: 45000, category: "Pest Control", image: "https://placehold.co/400x300/D4AF37/1E2A2F?text=Tick+Spray", nda: "NDA-UG-078", rating: 4.8, reviews: 21, stock: true }
+  ];
+
+  let cart = JSON.parse(localStorage.getItem('zooticCart')) || [];
+  function saveCart() { localStorage.setItem('zooticCart', JSON.stringify(cart)); updateCartUI(); }
+  function updateCartUI() { const count = cart.reduce((s,i)=>s+i.qty,0); document.getElementById('cartCount').innerText = count; if(document.getElementById('cartItemsList')) renderCartModal(); }
+  function renderCartModal() { const container = document.getElementById('cartItemsList'); if(!container) return; if(cart.length===0) { container.innerHTML='<p>Cart empty.</p>'; document.getElementById('cartTotal').innerHTML=''; return; } let html='', total=0; cart.forEach((item,idx)=>{ total+=item.price*item.qty; html+=`<div class="cart-item" style="display:flex; justify-content:space-between; border-bottom:1px solid #ddd; padding:8px;"><span>${item.name} x ${item.qty}</span><span>UGX ${(item.price*item.qty).toLocaleString()}</span><button onclick="removeFromCart(${idx})">Remove</button></div>`; }); container.innerHTML=html; document.getElementById('cartTotal').innerHTML=`<strong>Total: UGX ${total.toLocaleString()}</strong>`; }
+  function addToCart(product) { const existing = cart.find(p=>p.id===product.id); if(existing) existing.qty++; else cart.push({...product, qty:1}); saveCart(); alert(`${product.name} added to cart!`); }
+  function removeFromCart(index) { cart.splice(index,1); saveCart(); renderCartModal(); }
+  function emptyCart() { cart = []; saveCart(); renderCartModal(); cartModal.style.display='none'; }
+  const cartModal = document.getElementById('cartModal'), checkoutModal = document.getElementById('checkoutModal');
+  document.getElementById('cartIcon').onclick = () => { renderCartModal(); cartModal.style.display='flex'; };
+  document.getElementById('closeCart').onclick = () => cartModal.style.display='none';
+  document.getElementById('emptyCartBtn').onclick = () => emptyCart();
+  document.getElementById('proceedCheckoutBtn').onclick = () => { if(cart.length===0){ alert("Cart empty"); return; } cartModal.style.display='none'; openCheckout(); };
+  function openCheckout() { document.getElementById('checkoutStep1').style.display='block'; document.getElementById('checkoutStep2').style.display='none'; document.getElementById('checkoutStep3').style.display='none'; checkoutModal.style.display='flex'; }
+  document.getElementById('nextStepBtn').onclick = () => { let name=document.getElementById('fullName').value, addr=document.getElementById('address').value; if(!name||!addr){ alert("Please fill delivery details"); return; } document.getElementById('checkoutStep1').style.display='none'; document.getElementById('checkoutStep2').style.display='block'; };
+  function closeAllModals() { checkoutModal.style.display='none'; cartModal.style.display='none'; window.location.reload(); }
+  document.querySelectorAll('.pay-option').forEach(btn=>{ btn.addEventListener('click',(e)=>{ const method=e.target.getAttribute('data-method'); const totalVal = cart.reduce((s,i)=>s+(i.price*i.qty),0); const payLinkDiv=document.getElementById('payLinkArea'); payLinkDiv.innerHTML=`<p style="color:green;">🔗 ${method} Payment Link: <a href="#" id="simulatePay" style="background:gold; padding:8px 16px; display:inline-block; border-radius:40px;">Pay UGX ${totalVal.toLocaleString()}</a><br><i class="fas fa-lock"></i> SSL secured</p>`; document.getElementById('simulatePay')?.addEventListener('click',(ev)=>{ ev.preventDefault(); if(document.getElementById('createAccount').checked) alert("Account created! Welcome to Zootic."); document.getElementById('checkoutStep2').style.display='none'; document.getElementById('checkoutStep3').style.display='block'; cart=[]; saveCart(); updateCartUI(); setTimeout(()=>{ alert("✅ Order confirmed! SMS & Email sent (simulated). Thank you for shopping at Zootic."); closeAllModals(); },800); }); }); });
+  document.getElementById('closeCheckout').onclick = () => checkoutModal.style.display='none';
+  document.getElementById('continueShopBtn')?.addEventListener('click', closeAllModals);
+
+  // ---------- Enhanced Homepage with reviews, filters, dynamic products ----------
+  function renderProductsGrid(filterCategory = "all") {
+    let filtered = filterCategory === "all" ? products : products.filter(p => p.category === filterCategory);
+    return `<div class="filter-sidebar"><div class="filter-group"><label>Filter by species:</label><select id="speciesFilter"><option value="all">All</option><option value="Cattle">Cattle</option><option value="Poultry">Poultry</option><option value="Swine">Swine</option></select></div><div class="filter-group"><label>Price range:</label><input type="range" id="priceRange" min="0" max="90000" step="5000" value="90000"><span id="priceVal">Up to UGX 90k</span></div></div><div class="product-grid" id="dynamicProductGrid">${filtered.map(p => `
+      <div class="product-card" data-price="${p.price}">
+        <img src="${p.image}" alt="${p.name}">
+        <h4>${p.name}</h4>
+        <div class="rating"><i class="fas fa-star"></i> ${p.rating} (${p.reviews} reviews)</div>
+        <div class="price">UGX ${p.price.toLocaleString()}</div>
+        <div class="nda-badge">${p.nda}</div>
+        <p style="font-size:0.8rem; margin:8px 0;">${p.description?.substring(0,60)}...</p>
+        <button class="add-to-cart" data-id="${p.id}">Add to Cart</button>
+      </div>`).join('')}</div>`;
+  }
+  function attachProductEvents() { document.querySelectorAll('.add-to-cart').forEach(btn=>{ btn.addEventListener('click',(e)=>{ const id=parseInt(btn.dataset.id); const prod=products.find(p=>p.id===id); if(prod) addToCart(prod); }); }); }
+  function setupFilters() { const speciesFilter = document.getElementById('speciesFilter'); const priceRange = document.getElementById('priceRange'); const priceVal = document.getElementById('priceVal'); if(speciesFilter) speciesFilter.addEventListener('change',()=>applyFilters()); if(priceRange) priceRange.addEventListener('input',(e)=>{ priceVal.innerText=`Up to UGX ${e.target.value}`; applyFilters(); }); }
+  function applyFilters() { const species = document.getElementById('speciesFilter')?.value || "all"; const maxPrice = parseInt(document.getElementById('priceRange')?.value || 90000); let filtered = products.filter(p => p.price <= maxPrice); if(species !== "all") { filtered = filtered.filter(p => p.name.toLowerCase().includes(species.toLowerCase())); } const container = document.getElementById('dynamicProductGrid'); if(container) { container.innerHTML = filtered.map(p => `<div class="product-card"><img src="${p.image}"><h4>${p.name}</h4><div class="rating"><i class="fas fa-star"></i> ${p.rating} (${p.reviews})</div><div class="price">UGX ${p.price.toLocaleString()}</div><div class="nda-badge">${p.nda}</div><button class="add-to-cart" data-id="${p.id}">Add to Cart</button></div>`).join(''); attachProductEvents(); } }
+
+  // Blog carousel dynamic (latest posts)
+  function renderBlogPosts() { return `<div class="container"><h2 class="section-title">Latest Vet Advice (Bi-weekly)</h2><div class="product-carousel" style="display:flex; gap:24px; overflow-x:auto;"><div style="min-width:260px; background:#f0f7ed; padding:20px; border-radius:24px;"><h3>🐄 Dry Season Deworming</h3><p>April 2025 - Essential protocol for cattle.</p><i class="fas fa-calendar"></i> 2 days ago</div><div style="min-width:260px; background:#f0f7ed; padding:20px; border-radius:24px;"><h3>🐔 Newcastle Vaccination Schedule</h3><p>Protect your flock with our NDA vaccines.</p></div><div style="min-width:260px; background:#f0f7ed; padding:20px; border-radius:24px;"><h3>🌾 Pre-planting Tick Control</h3><p>Integrated pest management strategies.</p></div></div></div>`; }
+
+  function renderHomepage() { return `<section class="hero"><div class="container"><h2>Uganda's Online Veterinary Store</h2><p>Quality Animal Health Products, NDA Registered, Delivered to Your Door. Trusted by farmers nationwide.</p><a href="#" class="btn" id="shopNowBtn">Shop Now →</a></div></section><div class="pillars"><div class="pillar-card"><i class="fas fa-check-circle"></i><h3>Genuine Products</h3><p>NDA registered & vet-approved</p></div><div class="pillar-card"><i class="fas fa-tag"></i><h3>Affordable Prices</h3><p>Best prices in Uganda</p></div><div class="pillar-card"><i class="fas fa-truck"></i><h3>Fast Delivery</h3><p>Nationwide doorstep delivery</p></div></div><div class="container"><h2 class="section-title">Shop by Category</h2><div class="category-grid" id="categoryGridHome"></div><h2 class="section-title">All Products (with filters & reviews)</h2>${renderProductsGrid("all")}</div>${renderBlogPosts()}`; }
+  function loadCategoriesHome() { const cats = ["Veterinary Medicines","Animal Health Supplements","Veterinary Equipment","Animal Feeds","Pest and Disease Control","Farm Hygiene"]; const grid = document.getElementById('categoryGridHome'); if(grid) grid.innerHTML = cats.map(c => `<div class="category-item" data-filter-cat="${c}"><i class="fas fa-paw"></i><br>${c}</div>`).join(''); document.querySelectorAll('.category-item').forEach(el=>{ el.addEventListener('click',()=>{ const catName = el.getAttribute('data-filter-cat'); if(catName) { const filteredProds = products.filter(p=>p.category===catName); const productContainer = document.getElementById('dynamicProductGrid'); if(productContainer) productContainer.innerHTML = filteredProds.map(p=>`<div class="product-card"><img src="${p.image}"><h4>${p.name}</h4><div class="rating"><i class="fas fa-star"></i> ${p.rating}</div><div class="price">UGX ${p.price.toLocaleString()}</div><button class="add-to-cart" data-id="${p.id}">Add to Cart</button></div>`).join(''); attachProductEvents(); } else alert(`Browse ${el.innerText}`); }); }); }
+
+  // Additional pages: Contact + FAQ, About, Blog full, Sitemap, etc.
+  function renderContactFaq() { return `<div class="container" style="padding:48px 0;"><h2>Contact Zootic</h2><p><strong>📍 Address:</strong> Plot 14, Kampala Road, Kampala<br><strong>📞 Phone:</strong> +256 700 123 456<br><strong>✉️ Email:</strong> support@zooticuganda.com<br><strong>🕒 Hours:</strong> Mon-Fri 8am-6pm</p><div class="ssl-badge"><i class="fas fa-shield-alt"></i> Secure communication</div><h3>Send us a message</h3><textarea rows="3" placeholder="Your enquiry..."></textarea><br><button class="btn">Send</button><h3>📖 Frequently Asked Questions</h3><div><p><strong>❓ Are your products NDA-registered?</strong><br>✅ Yes, every medicine displays NDA number.</p><p><strong>❓ Do you deliver outside Kampala?</strong><br>✅ Yes, nationwide delivery via SafeBoda & courier.</p><p><strong>❓ Returns & refunds policy?</strong><br>✅ 7-day return for unopened items. Full refund after inspection.</p><p><strong>❓ Can I get veterinary advice?</strong><br>✅ Yes via our WhatsApp chat or blog articles updated bi-weekly.</p></div></div>`; }
+  function renderAbout() { return `<div class="container"><h2>About Zootic</h2><p>Zootic is Uganda’s premier digital veterinary marketplace, connecting farmers to authentic animal health products. Our stethoscope-and-map logo symbolizes veterinary care rooted in Uganda. We are NDA-compliant and committed to affordable, accessible livestock supplies.</p><p>Forest green for health, gold for quality — every page reflects our promise.</p></div>`; }
+  function renderFullBlog() { return `<div class="container"><h2>Vet Advice Blog</h2><div class="product-carousel" style="flex-direction:column; gap:20px;"><div style="background:#f5f7f0; padding:20px; border-radius:24px;"><h3>🐄 April: Deworming strategies for dairy cattle</h3><p>Learn about strategic deworming before rainy season. Zootic offers Levamisole & Albendazole.</p></div><div style="background:#f5f7f0; padding:20px; border-radius:24px;"><h3>🐔 Newcastle disease: Vaccination calendar</h3><p>Vaccinate at day 7 and 21 for optimal immunity. Get NDA-UG-045 from Zootic.</p></div><div style="background:#f5f7f0; padding:20px; border-radius:24px;"><h3>🌾 Tick resistance management</h3><p>Rotate acaricides; we stock the newest formulas.</p></div></div></div>`; }
+  function renderSitemapHtml() { return `<div class="container"><h2>HTML Sitemap</h2><ul><li><a href="#" data-page="home">Home</a></li><li><a href="#" data-page="shop">Shop (All categories)</a></li><li><a href="#" data-page="about">About</a></li><li><a href="#" data-page="blog">Blog</a></li><li><a href="#" data-page="contact">Contact/FAQ</a></li><li><a href="#" data-page="privacy">Privacy</a></li><li><a href="#" data-page="terms">Terms</a></li><li><a href="#" data-page="returns">Returns</a></li></ul><p><strong>XML Sitemap:</strong> <a href="#" id="xmlDummy">/sitemap.xml</a> (submitted to Google Search Console)</p></div>`; }
+  function renderPrivacy() { return `<div class="container"><h2>Privacy Policy</h2><p>We use SSL encryption, never share personal data. Read our full policy.</p></div>`; }
+  function renderTerms() { return `<div class="container"><h2>Terms & Conditions</h2><p>All sales subject to inspection. Payment via mobile money gateway.</p></div>`; }
+  function renderReturns() { return `<div class="container"><h2>Returns Policy</h2><p>Contact support within 7 days. Unopened items only.</p></div>`; }
+
+  function setBreadcrumb(page) { const bc = document.getElementById('breadcrumbContainer'); if(bc) bc.innerHTML = `<a href="#" data-page="home">Home</a> / <span>${page.charAt(0).toUpperCase()+page.slice(1)}</span>`; document.querySelectorAll('.breadcrumb a').forEach(a=>a.addEventListener('click',(e)=>{ e.preventDefault(); setActivePage('home'); })); }
+  function setActivePage(pageId) {
+    setBreadcrumb(pageId);
+    const main = document.getElementById('mainContent');
+    if(pageId === 'home') { main.innerHTML = renderHomepage(); loadCategoriesHome(); setupFilters(); attachProductEvents(); document.getElementById('shopNowBtn')?.addEventListener('click',()=>alert('Browse our catalog using categories!')); }
+    else if(pageId === 'contact') main.innerHTML = renderContactFaq();
+    else if(pageId === 'about') main.innerHTML = renderAbout();
+    else if(pageId === 'blog') main.innerHTML = renderFullBlog();
+    else if(pageId === 'sitemap') main.innerHTML = renderSitemapHtml();
+    else if(pageId === 'privacy') main.innerHTML = renderPrivacy();
+    else if(pageId === 'terms') main.innerHTML = renderTerms();
+    else if(pageId === 'returns') main.innerHTML = renderReturns();
+    else main.innerHTML = renderHomepage();
+    window.scrollTo(0,0);
+    attachProductEvents();
+    if(pageId !== 'home') setupFilters?.();
+  }
+  document.querySelectorAll('.main-nav a').forEach(link=>{ link.addEventListener('click',(e)=>{ e.preventDefault(); const page = link.getAttribute('data-page') || 'home'; setActivePage(page); }); });
+  document.querySelectorAll('.footer a[data-page]').forEach(fLink=>{ fLink.addEventListener('click',(e)=>{ e.preventDefault(); setActivePage(fLink.getAttribute('data-page')); }); });
+  document.getElementById('xmlSitemapLink')?.addEventListener('click',(e)=>{ e.preventDefault(); alert('sitemap.xml would be located at /sitemap.xml. For demo, this confirms SEO readiness.'); });
+  setActivePage('home');
+  updateCartUI();
+</script>
+</body>
+</html>
